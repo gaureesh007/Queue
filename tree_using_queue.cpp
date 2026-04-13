@@ -75,9 +75,7 @@ Node* Queue::dequeue() {
     return x;
 }
 
-void Node :: createTree(){
 
-}
 
 
 
